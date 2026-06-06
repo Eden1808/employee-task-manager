@@ -277,6 +277,13 @@ The page displays:
 - Done tasks
 
 ---
+## UI Design Note
+
+The frontend design was improved with the assistance of a UI/UX design skill to create a cleaner and more professional dashboard-style interface.
+
+The implementation still follows the assignment requirements: a single React page, functional components, useState, useEffect, loading state, error handling, and a plain HTML table styled with custom CSS.
+
+---
 
 ## Assumptions
 
